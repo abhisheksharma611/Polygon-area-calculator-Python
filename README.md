@@ -1,56 +1,51 @@
-📐 Polygon Area Calculator (OOP Project in Python)
+# 📐 Polygon Area Calculator (Python OOP)
 
-This project is a Polygon Area Calculator built using Python and Object Oriented Programming.
-It includes a Rectangle class and a Square class where Square inherits from Rectangle.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-This project helped me understand inheritance, method overriding, class design, and geometry calculations.
+A small **geometry toolkit** built with Python and OOP. It defines a `Rectangle` class and a `Square` class that inherits from it, with methods to compute area, perimeter, diagonal, draw the shape, and check how many shapes fit inside another.
 
-🚀 Features
+> 🎯 Built to practice **inheritance, method overriding, and class design**.
 
-Create Rectangle objects with width and height
+## ✨ Features
 
-Create Square objects with a single side length
+- Create `Rectangle` (width, height) and `Square` (side) objects
+- Compute area, perimeter, and diagonal
+- Modify dimensions via setter methods
+- Render shapes using `*` characters (`get_picture`)
+- Calculate how many shapes fit inside another (`get_amount_inside`)
+- Clean `__str__` object representation
 
-Calculate:
+## 🧠 Concepts Practiced
 
-Area
+`Classes & Objects` · `Inheritance` · `Method Overriding` · `Math` · `String Formatting` · `Loops`
 
-Perimeter
+## 🏗 Project Structure
 
-Diagonal
+| Class / Method | Description |
+|----------------|-------------|
+| `Rectangle` | Base shape with width & height |
+| `Square(Rectangle)` | Inherits Rectangle, single side |
+| `get_area()` / `get_perimeter()` | Geometry calculations |
+| `get_diagonal()` | Pythagorean diagonal |
+| `get_picture()` | ASCII drawing of the shape |
+| `get_amount_inside(shape)` | Fits count of one shape in another |
 
-Modify dimensions using setter methods
+## 💻 How to Run
 
-Display shapes using * characters
+```bash
+# Requires Python 3.8+
+python polygon_calculator.py
+```
 
-Check how many times one shape can fit inside another
+## 🎯 Learning Outcome
 
-Proper string representation of objects
+- Using inheritance in Python
+- Overriding methods in subclasses
+- Structuring programs around classes
+- Applying math formulas in code
 
-🧠 Concepts Used
+## 📌 Future Improvements
 
-Classes and Objects
-
-Inheritance
-
-Method Overriding
-
-Mathematical calculations
-
-String formatting
-
-Loops and conditions
-
-🎯 Learning Outcome
-
-Through this project, I learned how to:
-
-Use inheritance in Python
-
-Override methods in subclasses
-
-Structure programs using OOP
-
-Apply math formulas in code
-
-Build reusable class-based programs
+- [ ] Add `Circle` / `Triangle` classes
+- [ ] Unit tests with `pytest`
+- [ ] CLI to accept user dimensions
